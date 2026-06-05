@@ -1,0 +1,6 @@
+{
+  "name": "Younique Coaching Institute",
+  "description": "Official website of Younique Coaching Institute in Chitradurga. Offers elite ICSE, CBSE, and State Board tuitions and coaching classes for 1st to 10th standard with premium facilities and experienced teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
